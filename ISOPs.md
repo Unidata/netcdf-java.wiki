@@ -43,6 +43,6 @@ Here is a list of non-ported IOSPs, by netCDF-Java artifact:
 * Vis5DIosp
 
 
-If any of these are critical for your needs, please let us know by [opening an issue](https://github.com/Unidata/Unidata/issues/new?assignees=&labels=%3A"internal%3A+IOSP"&template=non-security-issues.md&title=) and we will work to get them ported.
+If any of these are critical for your needs, please let us know by [opening an issue](https://github.com/Unidata/Unidata/issues/new?assignees=&labels=%3A"internal%3A+IOSP"&template=public_api_feedback.md&title=) and we will work to get them ported.
 Again, some of these will eventually be ported for sure (e.g. NEXRAD level 2 and 3 IOSPs), but some might not.
 NetCDF-Java 6 will not have the ability to read files associated with non-ported IOSPs.
