@@ -13,6 +13,6 @@ Some of these Conventions may not be ported at all, depending on need. Here is a
 * Npp
 * Nssl
 
-If any of these are critical for your needs, [please let us know](https://github.com/Unidata/netcdf-java/issues/new?assignees=&labels=internal%3A%20IOSP&template=non-security-issues.md&title=) and we will work to get them ported.
+If any of these are critical for your needs, [please let us know](https://github.com/Unidata/netcdf-java/issues/new?assignees=&labels=internal%3A%20IOSP&template=public_api_feedback.md&title=) and we will work to get them ported.
 It's highly likely we will need a sample file to make this work.
 If a file is needed, it needs to be one that can be distributed with our test datasets, so no restrictions regarding reuse or licensing.
