@@ -4,7 +4,7 @@ The public API is described by the [javadocs](https://docs.unidata.ucar.edu/netc
 As a rule, deprecated methods indicate their replacement in the [javadocs that includes deprecations](https://docs.unidata.ucar.edu/netcdf-java/5.4/javadoc-with-deprecations/).
 Consider these sets of javadocs definitive and open an issue if they are incorrect, misleading, or missing.
 In some cases, functionality is being withdrawn.
-If that impacts you and there is no workaround, please [open an issue and let us know](https://github.com/Unidata/netcdf-java/issues/new?assignees=&labels=docs%3A%20content&template=non-security-issues.md&title=).
+If that impacts you and there is no workaround, please [open an issue and let us know](https://github.com/Unidata/netcdf-java/issues/new?assignees=&labels=docs%3A%20content&template=public_api_feedback.md&title=).
 
 Please open issues with any tips you have for changes as you encounter them.
 
