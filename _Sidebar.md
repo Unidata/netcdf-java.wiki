@@ -5,7 +5,8 @@
 ## Roadmap
   * General netCDF-Java [Roadmap](https://github.com/Unidata/netcdf-java/wiki/Roadmap-for-Netcdf-Java)
 
-## Public API Details (starting with `v5.4.0`):
+## Public API Details:
+  Starting with `v5.4.0`:
   * [Public API Javadocs](https://github.com/Unidata/netcdf-java/wiki/Javadocs)
   * [Common client changes](https://github.com/Unidata/netcdf-java/wiki/Client-changes)
   * Functionality not currently available through the public API:
