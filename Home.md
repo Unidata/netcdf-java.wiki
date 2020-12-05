@@ -1,5 +1,15 @@
 Welcome to the netcdf-java wiki!
 
-## Developer Related Documentation
+## Roadmap
+  * General netCDF-Java [Roadmap](https://github.com/Unidata/netcdf-java/wiki/Roadmap-for-Netcdf-Java)
 
-* [Running netCDF-Java tests](https://github.com/Unidata/netcdf-java/wiki/Testing)
+## Public API Details:
+  Starting with `v5.4.0`:
+  * [Public API Javadocs](https://github.com/Unidata/netcdf-java/wiki/Javadocs)
+  * [Common client changes](https://github.com/Unidata/netcdf-java/wiki/Client-changes)
+  * Functionality not currently available through the public API:
+    * [IOSPs](https://github.com/Unidata/netcdf-java/wiki/IOSPs)
+    * [Conventions](https://github.com/Unidata/netcdf-java/wiki/Conventions)
+
+## netCDF-Java Developer Related Documentation
+  * [Running netCDF-Java tests](https://github.com/Unidata/netcdf-java/wiki/Testing)
