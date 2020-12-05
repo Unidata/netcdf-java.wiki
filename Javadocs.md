@@ -4,5 +4,5 @@ Because of the current unclear landscape, getting the API "right" in terms of ba
 Getting it right will rely heavily on your feedback!
 
 Currently, the [netCDF-Java 5.4 javadocs](https://docs.unidata.ucar.edu/netcdf-java/5.4/javadoc/index.html?overview-summary.html) provides a first pass view of the public API.
-As you migrate to the new API, please let us know of holes you encounter in the javadoc descriptions.
+As you migrate to the new API, please let us know of holes you encounter in the javadoc descriptions by [opening an issue](https://github.com/Unidata/netcdf-java/issues/new?assignees=&labels=docs%3A%20content&template=public_api_feedback.md&title=).
 
