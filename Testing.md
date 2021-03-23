@@ -137,18 +137,18 @@ Note - It's not clear which RDA datasets are needed, or how to access them, so a
 There are a few JUnit Categories that are used to exclude tests from running on certain systems (for various reasons).
 These are **enabled** by default, and only disabled if gradle detects it is running on a specific system.
 
-| Test Category           | Description                                                    | System                |
-| ----------------------- | -------------------------------------------------------------- | --------------------- |
-| `NeedsExternalResource` | Tests that need network access to publicly available resources | Travis/GitHub Actions |
-| `NotTravis`             | Tests that should not be run on Travis or Github Actions       | Travis/GitHub Actions |
-| `NotJenkins`            | Tests that should not be run on Jenkins                        | Jenkins               |
+| Test Category           | Description                                                    | System         |
+| ----------------------- | -------------------------------------------------------------- | ---------------|
+| `NeedsExternalResource` | Tests that need network access to publicly available resources | GitHub Actions |
+| `NotPullRequest`        | Tests that should not be run against pull requests             | GitHub Actions |
+| `NotJenkins`            | Tests that should not be run on Jenkins                        | Jenkins        |
 
 If you would like to run the smaller set of tests run on these systems on your local machine, set the appropriate environmental variable (the value does not matter - it just needs to be set):
 
-| System                | Environmental Variable |
-| --------------------- | ---------------------- |
-| Travis/GitHub Actions | `TRAVIS`               |
-| Jenkins               | `JENKINS_URL`          |
+| System         | Environmental Variable |
+| -------------- | ---------------------- |
+| GitHub Actions | `GITHUB_ACTIONS`       |
+| Jenkins        | `JENKINS_URL`          |
 
 Finally, to bypass all of these checks and attempt to run every test possible for a given subproject, set the following system property:
 
